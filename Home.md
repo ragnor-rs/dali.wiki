@@ -32,4 +32,4 @@
 
 Мы используем `CircleFadingDaliDrawble` и `FadedDaliDrawable` из-за fade анимации, ее нельзя достичь используя только `CircleImageView`, все потому что `CircleImageView` отличается вызовом `onDraw` от стандартного `ImageView`, он банально там не использует тот drawable, который устанавливается в функции `setImageDrawable`, а именно на этом построена анимация в `Dali` и в других библиотеках, которые используют drawable для анимации. Поэтому задача была такая - взять ту же `DaliDrawable` и к ней добавить отображение в круге.
 
-Некоторые вещи можно сделать через стандартные способы `Glide`, например, такое как `BitmapTransformation` и `DeferredImageLoader`.
+Некоторые вещи можно сделать через стандартные способы `Glide`, например, такое как `CircleTransform(context)` и `DeferredImageLoader`.
